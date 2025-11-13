@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bloom Cafe NYC — Menu</title>
+  <meta name="description" content="Explore our coffee and pastries menu at Bloom Cafe NYC.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+  <meta property="og:title" content="Bloom Cafe NYC — Menu">
+  <meta property="og:description" content="Explore our coffee and pastries menu at Bloom Cafe NYC.">
+  <meta property="og:image" content="/assets/img/og-image.svg">
+  <meta property="og:type" content="website">
+  <link rel="stylesheet" href="/assets/css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="site-header__logo" href="/index.html" aria-label="Cafe Bloom NYC home">Cafe Bloom</a>
+      <div class="site-header__contact">
+        <a href="tel:+16464298734" class="site-header__contact-link">(646)-429-8734</a>
+        <a href="mailto:info@cafebloomnyc.com" class="site-header__contact-link">info@cafebloomnyc.com</a>
+      </div>
+      <button class="site-header__toggle" aria-controls="site-nav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="site-header__toggle-bar"></span>
+        <span class="site-header__toggle-bar"></span>
+        <span class="site-header__toggle-bar"></span>
+      </button>
+      <nav id="site-nav" class="site-nav" aria-label="Primary">
+        <ul class="site-nav__list">
+          <li><a class="site-nav__link" href="/index.html">Home</a></li>
+          <li><a class="site-nav__link" href="/menu.html" aria-current="page">Menu</a></li>
+          <li><a class="site-nav__link" href="/menu.html#drinks">Drinks</a></li>
+          <li><a class="site-nav__link" href="/index.html#catering">Catering</a></li>
+          <li><a class="site-nav__link" href="/contact.html#reservations">Reservations</a></li>
+          <li><a class="site-nav__link" href="/menu.html#specials">Specials</a></li>
+          <li><a class="site-nav__link" href="/index.html#parties">Parties</a></li>
+          <li><a class="site-nav__link site-nav__link--order" href="/menu.html#order">Order</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="section section--padded">
+      <div class="container">
+        <h1 class="section__title">Our Menu</h1>
+        <div style="text-align: center; margin: var(--space-5) 0;">
+          <a href="#order" class="btn btn--primary btn--large">Order Online</a>
+        </div>
+        <div class="menu-filters" role="tablist" aria-label="Menu categories">
+          <button class="btn" role="tab" aria-selected="true" data-filter="all">All</button>
+          <button class="btn" role="tab" aria-selected="false" data-filter="coffee">Coffee</button>
+          <button class="btn" role="tab" aria-selected="false" data-filter="pastries">Pastries</button>
+          <button class="btn" role="tab" aria-selected="false" data-filter="drinks" id="drinks">Drinks</button>
+          <button class="btn" role="tab" aria-selected="false" data-filter="specials" id="specials">Specials</button>
+        </div>
+        <div id="order" style="scroll-margin-top: 100px;"></div>
+        <div class="menu-grid">
+          <article class="menu-item" data-type="coffee">
+            <h3 class="menu-item__name">Espresso <span class="tag tag--accent">Featured</span></h3>
+            <p class="menu-item__desc">Rich, balanced shot</p>
+            <div class="menu-item__price">$3.25</div>
+          </article>
+          <article class="menu-item" data-type="coffee">
+            <h3 class="menu-item__name">Cappuccino</h3>
+            <p class="menu-item__desc">Velvety foam, classic</p>
+            <div class="menu-item__price">$4.50</div>
+          </article>
+          <article class="menu-item" data-type="coffee">
+            <h3 class="menu-item__name">Flat White</h3>
+            <p class="menu-item__desc">Smooth, creamy espresso</p>
+            <div class="menu-item__price">$4.75</div>
+          </article>
+          <article class="menu-item" data-type="coffee">
+            <h3 class="menu-item__name">Bloom Latte</h3>
+            <p class="menu-item__desc">Floral hints, smooth</p>
+            <div class="menu-item__price">$5.50</div>
+          </article>
+          <article class="menu-item" data-type="coffee">
+            <h3 class="menu-item__name">Chai Tea Latte</h3>
+            <p class="menu-item__desc">Spiced, warming</p>
+            <div class="menu-item__price">$4.75</div>
+          </article>
+          <article class="menu-item" data-type="drinks">
+            <h3 class="menu-item__name">Fresh Squeezed Lemonade <span class="tag">Popular</span></h3>
+            <p class="menu-item__desc">Fresh and refreshing</p>
+            <div class="menu-item__price">$3.50</div>
+          </article>
+          <article class="menu-item" data-type="pastries">
+            <h3 class="menu-item__name">Almond Croissant <span class="tag">Popular</span></h3>
+            <p class="menu-item__desc">Buttery, toasted almond</p>
+            <div class="menu-item__price">$4.25</div>
+          </article>
+          <article class="menu-item" data-type="pastries">
+            <h3 class="menu-item__name">Blueberry Muffin</h3>
+            <p class="menu-item__desc">Seasonal berries</p>
+            <div class="menu-item__price">$3.75</div>
+          </article>
+          <article class="menu-item" data-type="pastries">
+            <h3 class="menu-item__name">Cinnamon Roll</h3>
+            <p class="menu-item__desc">Warm spice glaze</p>
+            <div class="menu-item__price">$4.50</div>
+          </article>
+          <article class="menu-item" data-type="pastries">
+            <h3 class="menu-item__name">Belgium Waffle</h3>
+            <p class="menu-item__desc">Crisp and golden</p>
+            <div class="menu-item__price">$6.50</div>
+          </article>
+          <article class="menu-item" data-type="specials">
+            <h3 class="menu-item__name">Tres Golpe <span class="tag tag--accent">Special</span></h3>
+            <p class="menu-item__desc">Mashed plantains, fried cheese, salami, eggs</p>
+            <div class="menu-item__price">$12.00</div>
+          </article>
+          <article class="menu-item" data-type="specials">
+            <h3 class="menu-item__name">NY Skirt Steak</h3>
+            <p class="menu-item__desc">With yucca mash</p>
+            <div class="menu-item__price">$18.00</div>
+          </article>
+          <article class="menu-item" data-type="specials">
+            <h3 class="menu-item__name">Hawaiian Roll French Toast</h3>
+            <p class="menu-item__desc">With scrambled eggs and bacon</p>
+            <div class="menu-item__price">$14.00</div>
+          </article>
+          <article class="menu-item" data-type="specials">
+            <h3 class="menu-item__name">Lava Cake</h3>
+            <p class="menu-item__desc">With vanilla ice cream</p>
+            <div class="menu-item__price">$7.00</div>
+          </article>
+        </div>
+        <p style="margin-top:24px;"><a class="btn btn--ghost" href="#" aria-label="Download PDF Menu (placeholder)">Download PDF Menu</a></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <div class="site-footer__col">
+        <h3 class="site-footer__title">Location</h3>
+        <p class="site-footer__text">4394 Broadway<br>New York City, NY<br>10040</p>
+      </div>
+      <div class="site-footer__col">
+        <h3 class="site-footer__title">Hours</h3>
+        <p class="site-footer__text">
+          Tue, Thur, Fri: 8:30 AM - 6:00 PM<br>
+          Wed: 8:30 AM - 5:00 PM<br>
+          Sat: 10:00 AM - 7:00 PM<br>
+          Sun: 10:00 AM - 5:00 PM
+        </p>
+      </div>
+      <div class="site-footer__col">
+        <h3 class="site-footer__title">Find us on...</h3>
+        <p class="site-footer__social">
+          <a class="site-footer__social-link" href="https://facebook.com/cafebloomnyc" target="_blank" rel="noopener" aria-label="Facebook">Facebook</a>
+          <a class="site-footer__social-link" href="https://instagram.com/cafebloomnyc" target="_blank" rel="noopener" aria-label="Instagram">Instagram</a>
+          <a class="site-footer__social-link" href="https://yelp.com/biz/cafe-bloom-new-york" target="_blank" rel="noopener" aria-label="Yelp">Yelp</a>
+        </p>
+      </div>
+      <div class="site-footer__col">
+        <h3 class="site-footer__title">Contact us</h3>
+        <p class="site-footer__text">
+          Call us at <a href="tel:+16464298734" style="color: var(--accent-3);">(646)-429-8734</a><br>
+          Write us at <a href="mailto:info@cafebloomnyc.com" style="color: var(--accent-3);">info@cafebloomnyc.com</a>
+        </p>
+      </div>
+    </div>
+    <div class="site-footer__legal">
+      <div class="container">
+        <small>© <span id="year"></span> Cafe Bloom NYC. All rights reserved.</small>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/assets/js/app.js" defer></script>
+  <style>
+    .menu-filters { 
+      display:flex; 
+      gap:var(--space-3); 
+      margin: var(--space-6) 0 var(--space-7); 
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+    .menu-filters .btn {
+      padding: 12px 24px;
+      font-size: 15px;
+    }
+    .menu-filters .btn[aria-selected="true"] {
+      background: linear-gradient(135deg, var(--accent) 0%, var(--accent-dark) 100%);
+      color: var(--white);
+      border-color: var(--accent-dark);
+    }
+    .menu-filters .btn[aria-selected="false"] {
+      background: var(--white);
+      border-color: var(--muted);
+      color: var(--text);
+    }
+    .menu-filters .btn[aria-selected="false"]:hover {
+      background: var(--muted-light);
+      border-color: var(--accent);
+    }
+    .menu-grid { 
+      display:grid; 
+      grid-template-columns: 1fr; 
+      gap: var(--space-4);
+    }
+    @media (min-width: 720px){ 
+      .menu-grid { 
+        grid-template-columns: 1fr 1fr; 
+        gap: var(--space-5);
+      } 
+    }
+    .menu-item { 
+      display:grid; 
+      grid-template-columns: 1fr auto; 
+      gap: var(--space-2) var(--space-4); 
+      align-items: baseline; 
+      padding: var(--space-5); 
+      background: linear-gradient(135deg, var(--white) 0%, var(--bg-warm) 100%);
+      border: 2px solid var(--muted-light); 
+      border-radius: var(--radius-lg); 
+      box-shadow: var(--shadow);
+      transition: all var(--speed-2) ease;
+    }
+    .menu-item:hover {
+      transform: translateY(-4px);
+      box-shadow: var(--shadow-xl);
+      border-color: var(--accent-3);
+    }
+    .menu-item__name { 
+      margin:0; 
+      font-weight:700; 
+      font-size: 20px;
+      grid-column: 1 / 2;
+      font-family: var(--font-serif);
+      color: var(--text);
+      display: flex;
+      align-items: center;
+      gap: var(--space-2);
+      flex-wrap: wrap;
+    }
+    .menu-item__desc { 
+      margin: var(--space-2) 0 0 0; 
+      color: var(--text-soft);
+      grid-column: 1 / 2;
+      font-size: 14px;
+      line-height: 1.5;
+    }
+    .menu-item__price { 
+      font-weight:700; 
+      font-size: 22px;
+      color: var(--accent); 
+      grid-row: 1 / span 2; 
+      grid-column: 2 / 3; 
+      align-self: center;
+      font-family: var(--font-serif);
+    }
+  </style>
+</body>
+</html>

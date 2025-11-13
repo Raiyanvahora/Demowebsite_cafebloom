@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" fill="none">
+  <rect width="1200" height="630" fill="#FAF7F2"/>
+  <text x="80" y="160" font-family="Playfair Display, serif" font-size="72" fill="#2B2B2B">Bloom Cafe NYC</text>
+  <text x="80" y="240" font-family="Inter, sans-serif" font-size="28" fill="#2B2B2B">Fresh Coffee, Calm Moments</text>
+  <circle cx="980" cy="330" r="160" fill="#A9C7A3"/>
+  <circle cx="800" cy="260" r="80" fill="#6B4F3B" opacity=".9"/>
+</svg>
+
+

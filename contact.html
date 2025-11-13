@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bloom Cafe NYC — Contact</title>
+  <meta name="description" content="Contact Bloom Cafe NYC. Find our hours, address, and send us a message.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+  <meta property="og:title" content="Bloom Cafe NYC — Contact">
+  <meta property="og:description" content="Contact Bloom Cafe NYC. Find our hours, address, and send us a message.">
+  <meta property="og:image" content="/assets/img/og-image.svg">
+  <meta property="og:type" content="website">
+  <link rel="stylesheet" href="/assets/css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="site-header__logo" href="/index.html" aria-label="Cafe Bloom NYC home">Cafe Bloom</a>
+      <div class="site-header__contact">
+        <a href="tel:+16464298734" class="site-header__contact-link">(646)-429-8734</a>
+        <a href="mailto:info@cafebloomnyc.com" class="site-header__contact-link">info@cafebloomnyc.com</a>
+      </div>
+      <button class="site-header__toggle" aria-controls="site-nav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="site-header__toggle-bar"></span>
+        <span class="site-header__toggle-bar"></span>
+        <span class="site-header__toggle-bar"></span>
+      </button>
+      <nav id="site-nav" class="site-nav" aria-label="Primary">
+        <ul class="site-nav__list">
+          <li><a class="site-nav__link" href="/index.html">Home</a></li>
+          <li><a class="site-nav__link" href="/menu.html">Menu</a></li>
+          <li><a class="site-nav__link" href="/menu.html#drinks">Drinks</a></li>
+          <li><a class="site-nav__link" href="/index.html#catering">Catering</a></li>
+          <li><a class="site-nav__link" href="/contact.html#reservations" aria-current="page">Reservations</a></li>
+          <li><a class="site-nav__link" href="/menu.html#specials">Specials</a></li>
+          <li><a class="site-nav__link" href="/index.html#parties">Parties</a></li>
+          <li><a class="site-nav__link site-nav__link--order" href="/menu.html#order">Order</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="section section--padded">
+      <div class="container">
+        <h1 class="section__title">Contact Us</h1>
+        <div class="grid" style="grid-template-columns:1fr; gap:var(--space-6);">
+          <form data-contact>
+            <label>
+              <span>Name *</span>
+              <input required name="name" type="text">
+            </label>
+            <label>
+              <span>Email *</span>
+              <input required name="email" type="email">
+            </label>
+            <label>
+              <span>Message *</span>
+              <textarea required name="message" rows="5"></textarea>
+            </label>
+            <button class="btn btn--primary" type="submit">Send Message</button>
+          </form>
+
+          <div class="card" style="overflow:hidden; padding:0; border:2px solid var(--muted-light);">
+            <iframe title="Google map of Cafe Bloom NYC" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3020.123456789!2d-73.9278!3d40.8518!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zNDDCsDUxJzA2LjUiTiA3M8KwNTUnNDAuMSJX!5e0!3m2!1sen!2sus!4v1234567890123!5m2!1sen!2sus" style="border:0; width:100%; height:400px; display:block;"></iframe>
+          </div>
+        </div>
+
+        <div class="grid contact-info-grid" style="margin-top:var(--space-7);">
+          <div class="card" style="padding:var(--space-6);">
+            <h3 class="card__title">Hours</h3>
+            <table style="width:100%; border-collapse:collapse; margin-top:var(--space-3);">
+              <tbody>
+                <tr style="border-bottom:1px solid var(--muted);"><td style="padding:8px 0;">Tue, Thur, Fri</td><td style="text-align:right; padding:8px 0; font-weight:600; color:var(--accent);">8:30 AM - 6:00 PM</td></tr>
+                <tr style="border-bottom:1px solid var(--muted);"><td style="padding:8px 0;">Wed</td><td style="text-align:right; padding:8px 0; font-weight:600; color:var(--accent);">8:30 AM - 5:00 PM</td></tr>
+                <tr style="border-bottom:1px solid var(--muted);"><td style="padding:8px 0;">Sat</td><td style="text-align:right; padding:8px 0; font-weight:600; color:var(--accent);">10:00 AM - 7:00 PM</td></tr>
+                <tr><td style="padding:8px 0;">Sun</td><td style="text-align:right; padding:8px 0; font-weight:600; color:var(--accent);">10:00 AM - 5:00 PM</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="card" style="padding:var(--space-6);">
+            <h3 class="card__title">Address</h3>
+            <p style="margin:var(--space-3) 0 var(--space-4);">4394 Broadway, New York City, NY 10040</p>
+            <div style="display:flex; gap:var(--space-2); flex-wrap:wrap;">
+              <button class="btn btn--ghost" type="button" data-copy="4394 Broadway, New York City, NY 10040">Copy address</button>
+              <a class="btn btn--primary" href="https://maps.google.com?q=4394+Broadway+New+York+City+NY+10040" target="_blank" rel="noopener">Directions</a>
+            </div>
+          </div>
+          <div class="card" style="padding:var(--space-6);">
+            <h3 class="card__title">Contact</h3>
+            <p style="margin:var(--space-3) 0 0;">
+              <a href="tel:+16464298734" style="color:var(--accent); font-weight:600; display:block; margin-bottom:var(--space-2);">(646)-429-8734</a>
+              <a href="mailto:info@cafebloomnyc.com" style="color:var(--accent); font-weight:600;">info@cafebloomnyc.com</a>
+            </p>
+          </div>
+          <div id="reservations" class="card" style="padding:var(--space-6);">
+            <h3 class="card__title">Make a Reservation</h3>
+            <p style="margin:var(--space-3) 0 var(--space-4);">We are taking online reservations! Let's ensure you get a great table: Book today!</p>
+            <a href="tel:+16464298734" class="btn btn--primary">Book Table</a>
+          </div>
+          <div id="catering" class="card" style="padding:var(--space-6);">
+            <h3 class="card__title">Catering</h3>
+            <p style="margin:var(--space-3) 0 var(--space-4);">Whatever your occasion, however big or small, we have the perfect options to choose from. Cater your birthday party, holiday party, corporate events, wedding festivities and more!</p>
+            <a href="tel:+16464298734" class="btn btn--primary">Catering Packages</a>
+          </div>
+          <div id="parties" class="card" style="padding:var(--space-6);">
+            <h3 class="card__title">Private Parties</h3>
+            <p style="margin:var(--space-3) 0 var(--space-4);">Whether a birthday party, office function or any other special occasion - we take care of all the fine details, bringing your event to life, just as you imagined.</p>
+            <a href="tel:+16464298734" class="btn btn--primary">Book your party</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <div class="site-footer__col">
+        <h3 class="site-footer__title">Location</h3>
+        <p class="site-footer__text">4394 Broadway<br>New York City, NY<br>10040</p>
+      </div>
+      <div class="site-footer__col">
+        <h3 class="site-footer__title">Hours</h3>
+        <p class="site-footer__text">
+          Tue, Thur, Fri: 8:30 AM - 6:00 PM<br>
+          Wed: 8:30 AM - 5:00 PM<br>
+          Sat: 10:00 AM - 7:00 PM<br>
+          Sun: 10:00 AM - 5:00 PM
+        </p>
+      </div>
+      <div class="site-footer__col">
+        <h3 class="site-footer__title">Find us on...</h3>
+        <p class="site-footer__social">
+          <a class="site-footer__social-link" href="https://facebook.com/cafebloomnyc" target="_blank" rel="noopener" aria-label="Facebook">Facebook</a>
+          <a class="site-footer__social-link" href="https://instagram.com/cafebloomnyc" target="_blank" rel="noopener" aria-label="Instagram">Instagram</a>
+          <a class="site-footer__social-link" href="https://yelp.com/biz/cafe-bloom-new-york" target="_blank" rel="noopener" aria-label="Yelp">Yelp</a>
+        </p>
+      </div>
+      <div class="site-footer__col">
+        <h3 class="site-footer__title">Contact us</h3>
+        <p class="site-footer__text">
+          Call us at <a href="tel:+16464298734" style="color: var(--accent-3);">(646)-429-8734</a><br>
+          Write us at <a href="mailto:info@cafebloomnyc.com" style="color: var(--accent-3);">info@cafebloomnyc.com</a>
+        </p>
+      </div>
+    </div>
+    <div class="site-footer__legal">
+      <div class="container">
+        <small>© <span id="year"></span> Cafe Bloom NYC. All rights reserved.</small>
+      </div>
+    </div>
+  </footer>
+
+
+  <script src="/assets/js/app.js" defer></script>
+</body>
+</html>

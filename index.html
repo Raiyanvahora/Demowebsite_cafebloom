@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cafe Bloom NYC — Community-Focused Cafe in Washington Heights</title>
+  <meta name="description" content="Community-focused cafe in Washington Heights, NYC. Founded by Dominican Latinas, serving delicious food, coffee, and creating a welcoming space for neighbors.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+  <meta property="og:title" content="Cafe Bloom NYC — Community-Focused Cafe in Washington Heights">
+  <meta property="og:description" content="Community-focused cafe in Washington Heights, NYC. Founded by Dominican Latinas, serving delicious food, coffee, and creating a welcoming space for neighbors.">
+  <meta property="og:image" content="/assets/img/og-image.svg">
+  <meta property="og:type" content="website">
+  <link rel="stylesheet" href="/assets/css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="site-header__logo" href="/index.html" aria-label="Cafe Bloom NYC home">Cafe Bloom</a>
+      <div class="site-header__contact">
+        <a href="tel:+16464298734" class="site-header__contact-link">(646)-429-8734</a>
+        <a href="mailto:info@cafebloomnyc.com" class="site-header__contact-link">info@cafebloomnyc.com</a>
+      </div>
+      <button class="site-header__toggle" aria-controls="site-nav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="site-header__toggle-bar"></span>
+        <span class="site-header__toggle-bar"></span>
+        <span class="site-header__toggle-bar"></span>
+      </button>
+      <nav id="site-nav" class="site-nav" aria-label="Primary">
+        <ul class="site-nav__list">
+          <li><a class="site-nav__link" href="/index.html">Home</a></li>
+          <li><a class="site-nav__link" href="/menu.html">Menu</a></li>
+          <li><a class="site-nav__link" href="/menu.html#drinks">Drinks</a></li>
+          <li><a class="site-nav__link" href="/index.html#catering">Catering</a></li>
+          <li><a class="site-nav__link" href="/contact.html#reservations">Reservations</a></li>
+          <li><a class="site-nav__link" href="/menu.html#specials">Specials</a></li>
+          <li><a class="site-nav__link" href="/index.html#parties">Parties</a></li>
+          <li><a class="site-nav__link site-nav__link--order" href="/menu.html#order">Order</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="section hero">
+      <picture>
+        <source srcset="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=1600&q=80" media="(min-width: 768px)">
+        <img class="hero__img" src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=1200&q=80" alt="Cozy cafe interior with latte art at Cafe Bloom NYC" loading="eager">
+      </picture>
+      <div class="hero__overlay"></div>
+      <div class="container hero__content">
+        <p class="hero__location">Visit us at 4394 Broadway, New York City, NY 10040</p>
+        <h1 class="hero__title">Start MY Order</h1>
+        <p class="hero__sub">Don't feel like cooking today?<br>Your favorite food is just a click away. Order online and enjoy!</p>
+        <div class="hero__actions">
+          <a class="btn btn--primary btn--large" href="/menu.html#order">Order Online</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section section--padded reveal-on-scroll">
+      <div class="container">
+        <div class="section__head">
+          <h2 class="section__title">About Cafe Bloom</h2>
+          <h3 class="section__subtitle">Give your day a tasty edge</h3>
+        </div>
+        <div class="about-content">
+          <p class="about-text">
+            Bloom is a community-focused cafe located on 187th Street. Founded by two Dominican Latinas born and raised in Washington Heights, it offers a safe and welcoming space for neighbors to gather. The cafe is committed to empowering the community, especially youth, through our summer programs and by supporting local creatives and events.
+          </p>
+          <a href="/about.html" class="btn btn--ghost">Read more about us</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="catering" class="section section--padded reveal-on-scroll" style="background: linear-gradient(135deg, var(--bg-warm) 0%, var(--white) 100%);">
+      <div class="container">
+        <div class="feature-section">
+          <div class="feature-section__content">
+            <h2 class="section__title">Catering</h2>
+            <h3 class="section__subtitle">We cater to all occasions</h3>
+            <p class="feature-section__text">
+              Catering tailored to your needs. From corporate events to weddings, we design menus for every occasion.
+            </p>
+            <a href="/contact.html#catering" class="btn btn--primary">Catering Packages</a>
+          </div>
+          <div class="feature-section__image">
+            <img src="https://images.unsplash.com/photo-1540189549336-e6e99c3679fe?auto=format&fit=crop&w=900&q=80" alt="Catering display with assorted dishes" loading="lazy">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="parties" class="section section--padded reveal-on-scroll">
+      <div class="container">
+        <div class="feature-section feature-section--reverse">
+          <div class="feature-section__content">
+            <h2 class="section__title">Private Parties</h2>
+            <h3 class="section__subtitle">Your search is over.</h3>
+            <p class="feature-section__text">
+              Cafe Bloom has the perfect space for birthday bashes, holiday parties, corporate events, wedding festivities, and more!
+            </p>
+            <a href="/contact.html#parties" class="btn btn--primary">Book your party</a>
+          </div>
+          <div class="feature-section__image">
+            <img src="https://images.unsplash.com/photo-1543353071-873f17a7a088?auto=format&fit=crop&w=900&q=80" alt="Guests enjoying a private party at Cafe Bloom" loading="lazy">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="gallery" class="section section--padded reveal-on-scroll">
+      <div class="container">
+        <div class="section__head">
+          <h2 class="section__title">Gallery</h2>
+        </div>
+        <div class="slideshow" data-slideshow>
+          <button class="slideshow__control slideshow__control--prev" aria-label="Previous slide">&#10094;</button>
+          <div class="slideshow__track">
+            <div class="slideshow__slide">
+              <img src="https://images.unsplash.com/photo-1504754524776-8f4f37790ca0?auto=format&fit=crop&w=1200&q=80" alt="Signature latte art at Cafe Bloom" loading="lazy">
+              <div class="slideshow__content">
+                <h3>Dishes for the whole family!</h3>
+                <p>Prepared to Perfection</p>
+                <a href="/menu.html" class="btn btn--primary">Our Menu</a>
+              </div>
+            </div>
+            <div class="slideshow__slide">
+              <img src="https://images.unsplash.com/photo-1525755662778-989d0524087e?auto=format&fit=crop&w=1200&q=80" alt="Catering spread ready for guests" loading="lazy">
+              <div class="slideshow__content">
+                <h3>We offer catering for all your special occasions</h3>
+                <a href="/contact.html#catering" class="btn btn--primary">Catering</a>
+              </div>
+            </div>
+            <div class="slideshow__slide">
+              <img src="https://images.unsplash.com/photo-1447933601403-0c6688de566e?auto=format&fit=crop&w=1200&q=80" alt="Elegant cafe seating ready for reservations" loading="lazy">
+              <div class="slideshow__content">
+                <h3>Ensure you never miss out</h3>
+                <p>Make an online reservation</p>
+                <a href="/contact.html#reservations" class="btn btn--primary">Reservations</a>
+              </div>
+            </div>
+            <div class="slideshow__slide">
+              <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=1200&q=80" alt="Exterior of Cafe Bloom NYC" loading="lazy">
+              <div class="slideshow__content">
+                <h3>Welcome to Cafe Bloom</h3>
+                <p>Your neighborhood cafe</p>
+              </div>
+            </div>
+          </div>
+          <button class="slideshow__control slideshow__control--next" aria-label="Next slide">&#10095;</button>
+          <div class="slideshow__indicators">
+            <button class="slideshow__indicator" aria-label="Slide 1" data-slide="0"></button>
+            <button class="slideshow__indicator" aria-label="Slide 2" data-slide="1"></button>
+            <button class="slideshow__indicator" aria-label="Slide 3" data-slide="2"></button>
+            <button class="slideshow__indicator" aria-label="Slide 4" data-slide="3"></button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="reviews" class="section section--padded reveal-on-scroll">
+      <div class="container">
+        <div class="section__head">
+          <h2 class="section__title">Reviews</h2>
+        </div>
+        <div class="reviews" data-reviews>
+          <button class="reviews__control reviews__control--prev" aria-label="Previous review">&#10094;</button>
+          <div class="reviews__track">
+            <article class="reviews__item">
+              <div class="reviews__source">Review by - Yelp</div>
+              <div class="reviews__rating">five star review by Nancy B:</div>
+              <div class="reviews__stars" aria-hidden="true">★★★★★</div>
+              <blockquote class="reviews__quote">
+                I can't believe I took me so long to discover this new place in my neighborhood. Cafe Bloom is a treasure! The food was excellent, the owner was on site and super friendly, and the decor and ambiance made me feel right at home. It's a little delicious affordable oasis on that stretch of Broadway.
+              </blockquote>
+              <cite class="reviews__author">— Nancy B</cite>
+            </article>
+            <article class="reviews__item">
+              <div class="reviews__source">Review by - Yelp</div>
+              <div class="reviews__rating">five star review by Wc E:</div>
+              <div class="reviews__stars" aria-hidden="true">★★★★★</div>
+              <blockquote class="reviews__quote">
+                The best flat white I've ever tasted. Brunch was serviceable. The Belgium waffles and bacon were cooked just right ( at least to my taste). The fried eggs were just as ordered. I was looking for a low-stress environment to just enjoy my coffee and read my newspaper. As I live just up the block, I will certainly eat here again.
+              </blockquote>
+              <cite class="reviews__author">— Wc E</cite>
+            </article>
+            <article class="reviews__item">
+              <div class="reviews__source">Review by - Yelp</div>
+              <div class="reviews__rating">five star review by Rr T:</div>
+              <div class="reviews__stars" aria-hidden="true">★★★★★</div>
+              <blockquote class="reviews__quote">
+                Highly recommend this place! I had a huge craving for fresh squeezed lemonade and Bloom has it! Friendly staff with a smile. Really enjoyed this accidental find but can't wait to return to try their other offerings at some point!
+              </blockquote>
+              <cite class="reviews__author">— Rr T</cite>
+            </article>
+            <article class="reviews__item">
+              <div class="reviews__source">Review by - Yelp</div>
+              <div class="reviews__rating">five star review by Summer S:</div>
+              <div class="reviews__stars" aria-hidden="true">★★★★★</div>
+              <blockquote class="reviews__quote">
+                Stopped in here for an hour to do some work on my computer before getting my nails done nearby. Wow! I was pleasantly surprised and impressed. I had a chai tea latte. This cafe is so cute. The service of the guy working the counter/tables is what stood out. I go to cafes in the city quite a bit and can't remember the last time I had this good of customer service. I didn't get any food but they have a good selection including vegetarian options. Will be back for sure.
+              </blockquote>
+              <cite class="reviews__author">— Summer S</cite>
+            </article>
+            <article class="reviews__item">
+              <div class="reviews__source">Review by - Yelp</div>
+              <div class="reviews__rating">five star review by Christy M H:</div>
+              <div class="reviews__stars" aria-hidden="true">★★★★★</div>
+              <blockquote class="reviews__quote">
+                Everyone knows how much I love this place. This time I brought friends and noticed how great their brunch is! My service pup was welcome, which we love! The coffee as usual was amazing, the service was attentive as always and I also noticed how cute their golden girls decor was! Every time I come I love this place more and more. I hope yall don't get tired of me!
+              </blockquote>
+              <cite class="reviews__author">— Christy M H</cite>
+            </article>
+          </div>
+          <button class="reviews__control reviews__control--next" aria-label="Next review">&#10095;</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="newsletter" class="section section--padded reveal-on-scroll" style="background: linear-gradient(135deg, var(--accent-2) 0%, var(--accent-2-dark) 100%);">
+      <div class="container">
+        <div class="newsletter">
+          <h2 class="section__title" style="color: white; text-align: center;">Newsletter</h2>
+          <form class="newsletter__form" data-newsletter>
+            <input type="email" placeholder="Enter your email" required class="newsletter__input">
+            <button type="submit" class="btn btn--primary">Subscribe</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <div class="site-footer__col">
+        <h3 class="site-footer__title">Location</h3>
+        <p class="site-footer__text">4394 Broadway<br>New York City, NY<br>10040</p>
+      </div>
+      <div class="site-footer__col">
+        <h3 class="site-footer__title">Hours</h3>
+        <p class="site-footer__text">
+          Tue, Thur, Fri: 8:30 AM - 6:00 PM<br>
+          Wed: 8:30 AM - 5:00 PM<br>
+          Sat: 10:00 AM - 7:00 PM<br>
+          Sun: 10:00 AM - 5:00 PM
+        </p>
+      </div>
+      <div class="site-footer__col">
+        <h3 class="site-footer__title">Find us on...</h3>
+        <p class="site-footer__social">
+          <a class="site-footer__social-link" href="https://facebook.com/cafebloomnyc" target="_blank" rel="noopener" aria-label="Facebook">Facebook</a>
+          <a class="site-footer__social-link" href="https://instagram.com/cafebloomnyc" target="_blank" rel="noopener" aria-label="Instagram">Instagram</a>
+          <a class="site-footer__social-link" href="https://yelp.com/biz/cafe-bloom-new-york" target="_blank" rel="noopener" aria-label="Yelp">Yelp</a>
+        </p>
+      </div>
+      <div class="site-footer__col">
+        <h3 class="site-footer__title">Contact us</h3>
+        <p class="site-footer__text">
+          Call us at <a href="tel:+16464298734" style="color: var(--accent-3);">(646)-429-8734</a><br>
+          Write us at <a href="mailto:info@cafebloomnyc.com" style="color: var(--accent-3);">info@cafebloomnyc.com</a>
+        </p>
+      </div>
+    </div>
+    <div class="site-footer__legal">
+      <div class="container">
+        <small>© <span id="year"></span> Cafe Bloom NYC. All rights reserved.</small>
+      </div>
+    </div>
+  </footer>
+  
+  <div class="floating-cta">
+    <a href="/menu.html#order" class="btn btn--primary">Order</a>
+    <a href="/contact.html#reservations" class="btn btn--primary">Reserve</a>
+  </div>
+
+  <div class="lightbox" data-lightbox-overlay aria-hidden="true" role="dialog" aria-label="Image preview">
+    <button class="lightbox__close" data-lightbox-close aria-label="Close preview">×</button>
+    <img class="lightbox__img" alt="">
+  </div>
+
+  <div class="toast" role="status" aria-live="polite" aria-atomic="true" hidden></div>
+
+  <script src="/assets/js/app.js" defer></script>
+</body>
+</html>
+
+
